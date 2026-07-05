@@ -1,1 +1,7 @@
 Authentication Features
+
+User login
+User logout
+Password validation
+Session management
+Remember me option
